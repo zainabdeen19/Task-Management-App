@@ -1,0 +1,309 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Production builds
+/dist/
+/build/
+
+# Environment files
+.env*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# .NET Core
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.lib
+*.a
+*.rsp
+*.aps
+*.cache
+*.log
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.sln.cache
+*.pidb
+*.userprefs
+*.usertasks
+*.user
+*.ide
+*.cache
+*.log
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*.temp
+*.swp
+*.swo
+*.swn
+*.swo
+*.swn
+*.pidb
+*.userprefs
+*.usertasks
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# StyleCop
+StyleCopReport.xml
+
+# Files built by Visual Studio
+*.obj
+*.exe
+*.pdb
+*.cache
+*.dll
+*.dll.config
+*.exe.config
+*.exp
+*.ilk
+*.lib
+*.metagen
+*.nupkg
+*.rsp
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.userprefs
+*.usertasks
+*.suo
+*.user
+*.unsuccessfulbuild
+*.vsidx
+*.dbmdl
+*.jfm
+*.jfm.cache
+*.jfm.metadata
+*.jfm.metadata.cache
+*.jfm.metadata.tmp
+*.jfm.tmp
+*.jfm.tmp.cache
+*.jfm.tmp.metadata
+*.jfm.tmp.metadata.cache
+*.jfm.tmp.metadata.tmp
+
+# Click-Once directory
+publish/
+
+# Visual Studio 2015+ cache/options directory
+.vs/
+
+# MSTest test Results
+[TestResults]*.coveragexml
+*.testresult
+
+# NUNIT
+*.VisualState.xml
+TestResult.xml
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Visual Studio Code Coverage
+*.coverage
+*.coveragexml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# JustCode
+*.JustCode
+
+# WebStorm
+*.ws.js
+
+# TeamCity
+_TeamCity*
+
+# DotCover
+*.dotCover
+
+# AxoCover
+*.axoCover/*
+!.axoCover/settings.json
+
+# Moq
+*.moq
+
+# .NET Auto-generated files
+*.AssemblyInfo.cs
+*.AssemblyAttributes.cs
+*.nunit
+
+# .NET Data
+*.mdf
+*.ldf
+*.ndf
+
+# .NET Core
+runtimeconfig.dev.json
+*.js.map
+*.css.map
+
+# .NET 5+ (MSBuild)
+*.binlog
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# JustCode
+*.JustCode
+
+# WebStorm
+*.ws.js
+
+# TeamCity
+_TeamCity*
+
+# DotCover
+*.dotCover
+
+# AxoCover
+*.axoCover/*
+!.axoCover/settings.json
+
+# Moq
+*.moq
+
+# .NET Auto-generated files
+*.AssemblyInfo.cs
+*.AssemblyAttributes.cs
+*.nunit
+
+# .NET Data
+*.mdf
+*.ldf
+*.ndf
+
+# .NET Core
+runtimeconfig.dev.json
+*.js.map
+*.css.map
+
+# .NET 5+ (MSBuild)
+*.binlog
+
+# Backup & temp files
+*.bak
+*.tmp
+*.temp
+~*
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.usertasks
+*.sln.cache
+*.pidb
+*.userprefs
+*.usertasks
+
+# NuGet
+*.nuget.props
+*.nuget.targets
+packages/
+*.nupkg
+
+# .NET Core User Secrets
+secrets.json
+
+# Azure Functions
+local.settings.json
+
+# Rider
+*.DotSettings
+*.DotSettings.user
+_Rider/
+
+# Mac files
+.DS_Store
+._*
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux files
+*~
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# VS Code
+.vscode/settings.json
+!.vscode/settings.json
+.history/

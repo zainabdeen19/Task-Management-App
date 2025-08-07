@@ -1,0 +1,38 @@
+.task-list {
+  margin-top: 20px;
+}
+
+.task-section {
+  margin-bottom: 30px;
+}
+
+.task-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #555;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.task-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.no-tasks {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .task-section h3 {
+    font-size: 1.25rem;
+  }
+  
+  .no-tasks {
+    padding: 30px 15px;
+  }
+}
